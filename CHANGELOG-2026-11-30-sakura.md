@@ -22,4 +22,4 @@
 - 页脚新增“筑梦喵形象不可复用”提示，说明转载、改编及跨项目使用需事先书面授权，并链接形象档案仓库。
 - 来源与授权说明：[mengmiao-sticker-archive](https://github.com/beizilaoshi/mengmiao-sticker-archive)。
 - 验证：HTMLParser 结构解析、页面 ID 唯一性、CSS 花括号、全部内联脚本 `node --check`、图标透明通道与文件存在性、`git diff --check` 通过。
-- 发布状态：本地更新，待提交推送并检查 Pages 部署。
+- 发布：提交 `0b80119` 已推送至 `main`；实测 https://gongzhushe.cn/ 已包含页脚声明及 favicon 路径，favicon URL 返回 HTTP 200（427,579 字节）。
